@@ -92,7 +92,7 @@ client.on('messageCreate', async (message) => {
 async function iniciarBot() {
     try {
         await player.extractors.loadMulti(DefaultExtractors);
-        await client.login('MTUzMDY1OTkzNzE0NjEwOTk2Mg.GBuHCo._Rr-xJg9IycxA2wzBEmwRslgh-YWoXFBM_xCrM'); // <-- COLOQUE SEU TOKEN AQUI
+        await client.login('SEU_TOKEN'); // <-- COLOQUE SEU TOKEN AQUI
     } catch (error) {
         console.error('Erro ao iniciar o bot:', error);
     }
